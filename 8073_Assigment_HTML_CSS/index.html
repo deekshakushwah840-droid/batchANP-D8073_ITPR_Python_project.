@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pill Navbar</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background-color: #f8f8f8;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+
+    .navbar {
+      display: flex;
+      align-items: center;
+      background-color: #181818;
+      padding: 8px;
+      border-radius: 9999px;
+      gap: 36px;
+      box-shadow: 0 24px 36px -8px rgba(0, 0, 0, 0.25);
+    }
+
+    /* Left circular logo */
+    .logo {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: 48px;
+      height: 48px;
+      background-color: #ffffff;
+      border-radius: 50%;
+      flex-shrink: 0;
+      text-decoration: none;
+    }
+
+    .logo svg {
+      width: 24px;
+      height: 24px;
+      fill: #181818;
+    }
+
+    /* Navigation links */
+    .nav-links {
+      display: flex;
+      list-style: none;
+      gap: 32px;
+      margin: 0;
+      padding: 0;
+    }
+
+    .nav-links a {
+      color: #f1f1f1;
+      text-decoration: none;
+      font-size: 16px;
+      font-weight: 400;
+      letter-spacing: 0.2px;
+      transition: color 0.2s ease;
+    }
+
+    .nav-links a:hover {
+      color: #a1a1aa;
+    }
+
+    /* Right pill button */
+    .cta-button {
+      background-color: #ffffff;
+      color: #181818;
+      text-decoration: none;
+      padding: 13px 26px;
+      border-radius: 9999px;
+      font-size: 15px;
+      font-weight: 500;
+      white-space: nowrap;
+      transition: transform 0.15s ease, background-color 0.2s ease;
+    }
+
+    .cta-button:hover {
+      background-color: #f0f0f0;
+      transform: scale(1.02);
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="navbar">
+    <!-- Logo -->
+    <a href="#" class="logo" aria-label="Home">
+      <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="12" cy="12" r="5.5" />
+        <ellipse cx="12" cy="12" rx="10.5" ry="3.2" fill="none" stroke="#181818" stroke-width="1.6" transform="rotate(-20 12 12)" />
+      </svg>
+    </a>
+
+    <!-- Links -->
+    <ul class="nav-links">
+      <li><a href="#work">Work</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#playground">Playground</a></li>
+      <li><a href="#resource">Resource</a></li>
+    </ul>
+
+    <!-- Email CTA -->
+    <a href="mailto:ihyaet@gmail.com" class="cta-button">ihyaet@gmail.com</a>
+  </nav>
+
+</body>
+</html>
